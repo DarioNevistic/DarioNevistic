@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Dario Nevistić</h1>
 
-<!--
-**DarioNevistic/DarioNevistic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>Software Engineer</strong><br />
+  Product Engineering · Software Architecture · Automation
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  Bosnia and Herzegovina &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/darionevistic">LinkedIn</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I've spent the past 10 years building software products, mostly on the backend. I like understanding how a business works before deciding how its software should work.
+
+I've worked across ticketing, energy markets, healthcare, sports, enterprise software, and smart home automation. Along the way, I've led backend engineering teams while staying hands-on with system design and development.
+
+### What I work on
+
+- **Product engineering** — understanding business requirements, modeling domains, and turning complex processes into software.
+- **Software architecture** — designing systems, defining boundaries, and making practical technical decisions.
+- **Distributed systems** — asynchronous processing, messaging, data consistency, and failure handling.
+- **Automation & integration** — automating business workflows, connecting external systems, and keeping data in sync.
+- **Applied AI & developer tooling** — integrating AI into software products and improving engineering workflows.
+
+### Technologies
+
+Go is my main language. I also work with Python and TypeScript.
+
+![Go](https://img.shields.io/badge/Go-24292f?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
